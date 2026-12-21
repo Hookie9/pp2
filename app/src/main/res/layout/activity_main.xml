@@ -126,8 +126,36 @@
             android:focusable="true"
             android:gravity="center"
             android:padding="12dp"
-            android:text="Уведомления выключены — таймера в шторке не будет. Нажми, чтобы включить"
+            android:text="Уведомления выключены — нажми, чтобы включить"
             android:textColor="@color/danger"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/overlayHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Разреши показ поверх других приложений, чтобы окно таймера появлялось поверх экрана"
+            android:textColor="@color/accent"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/fullscreenHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Разреши полноэкранные будильники, чтобы экран открывался при блокировке телефона"
+            android:textColor="@color/accent"
             android:textSize="13sp"
             android:visibility="gone" />
 
